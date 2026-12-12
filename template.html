@@ -9,11 +9,13 @@
   :root{
     --bg:#f6f6f4; --card:#ffffff; --ink:#1b1b1f; --muted:#6d6d75; --line:#e6e6e2;
     --accent:#c8452f; --accent-soft:#fdeee9; --star:#e8a33d;
+    --ok:#2f8a5f; --ok-soft:#eef7f1;
     --chip:#f0f0ec; --shadow:0 1px 2px rgba(0,0,0,.04), 0 8px 24px -16px rgba(0,0,0,.3);
   }
   @media (prefers-color-scheme: dark){
     :root{ --bg:#16161a; --card:#1e1e24; --ink:#f2f2f4; --muted:#9a9aa4; --line:#2c2c34;
            --accent:#ff7a5c; --accent-soft:#33211d; --star:#f0b556; --chip:#26262e;
+           --ok:#5fd39b; --ok-soft:#1b2a22;
            --shadow:0 1px 2px rgba(0,0,0,.3), 0 12px 28px -18px rgba(0,0,0,.9); }
   }
   *{box-sizing:border-box}
@@ -30,11 +32,12 @@
   h1{font-size:22px;line-height:1.3;margin:0 0 6px;letter-spacing:-.01em}
   h1 .dot{color:var(--accent)}
   .sub{color:var(--muted);font-size:13px;margin:0}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0 4px}
+  .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:16px 0 4px}
   .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
   .stat b{display:block;font-size:19px;font-weight:650;letter-spacing:-.02em}
   .stat span{font-size:11px;color:var(--muted)}
   .stat.hl b{color:var(--accent)}
+  .stat.ok b{color:var(--ok)}
 
   /* ---------- 控件 ---------- */
   .controls{
@@ -49,8 +52,7 @@
   }
   .search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
   .search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);opacity:.45}
-  .filters{display:flex;gap:6px;margin-top:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
-  .filters::-webkit-scrollbar{display:none}
+  .filters{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
   .fbtn{
     flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--muted);
     border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer;font-family:inherit;
@@ -79,6 +81,7 @@
   .stars{font-size:11px;color:var(--star);letter-spacing:-1px}
   .st{font-size:11px;padding:1px 7px;border-radius:999px;background:var(--chip);color:var(--muted);margin-left:auto}
   .st.sent{background:var(--accent-soft);color:var(--accent)}
+  .st.done{background:var(--ok-soft);color:var(--ok)}
   .co{font-size:15px;font-weight:650;letter-spacing:-.01em;margin:0 0 2px}
   .jt{font-size:13.5px;color:var(--muted);margin:0}
   .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
@@ -91,9 +94,31 @@
   footer{color:var(--muted);font-size:12px;text-align:center;margin-top:36px;line-height:1.8}
   footer code{background:var(--chip);padding:1px 5px;border-radius:4px;font-size:11px}
   .empty{text-align:center;color:var(--muted);padding:60px 0;font-size:13.5px}
+
+  /* ---------- 已投标记 ---------- */
+  .card.done{border-color:var(--ok);background:var(--ok-soft)}
+  .mark{
+    border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:7px;
+    font-size:11.5px;font-family:inherit;padding:4px 9px;cursor:pointer;flex:0 0 auto;
+  }
+  .mark:hover{border-color:var(--ok);color:var(--ok)}
+  .mark.on{border-color:var(--ok);background:var(--ok);color:#fff;font-weight:600}
+  .mark.on:hover{opacity:.85;color:#fff}
+  .copybtn{
+    margin-top:10px;border:1px dashed var(--line);background:transparent;color:var(--muted);
+    border-radius:9px;padding:7px 12px;font-size:12px;font-family:inherit;cursor:pointer;width:100%;
+  }
+  .copybtn:hover{border-color:var(--accent);color:var(--accent)}
+  .toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,14px);opacity:0;pointer-events:none;
+    background:var(--ink);color:var(--bg);font-size:12.5px;padding:8px 14px;border-radius:999px;
+    transition:.22s;z-index:50;max-width:80vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
   @media(max-width:420px){
-    .stats{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(3,1fr)}
     h1{font-size:20px}
+    .stat b{font-size:17px}
   }
 </style>
 </head>
@@ -118,17 +143,21 @@
       <button class="fbtn" data-f="status" data-v="">全部状态</button>
       <button class="fbtn" data-f="status" data-v="待筛">待筛</button>
       <button class="fbtn" data-f="status" data-v="待投">待投</button>
+      <button class="fbtn" data-f="status" data-v="已投">已投</button>
       <span class="sep"></span>
       <button class="fbtn" data-f="minStar" data-v="0">全部星级</button>
       <button class="fbtn" data-f="minStar" data-v="4">⭐⭐⭐⭐+</button>
     </div>
   </div>
 
+  <div id="appliedBar"></div>
+
   <main id="list"></main>
 
   <footer>
     数据来源：BOSS 直聘为主 · 每日自动抓取入库<br>
-    <span id="gen"></span> · 共 <span id="cnt"></span> 条
+    <span id="gen"></span> · 共 <span id="cnt"></span> 条<br>
+    「已投」标记保存在本机浏览器（localStorage），复制清单可回填到进度表
   </footer>
 </div>
 
@@ -136,24 +165,71 @@
 const DATA = __DATA__;
 const state = { q:'', city:'', status:'', minStar:0 };
 
+/* ---------- 已投标记（本机浏览器 localStorage，双向上报：标记 / 取消） ---------- */
+const KEY = 'job-tracker.applied.v2';
+const OLD = 'job-tracker.applied.v1';
+let marked, unmarked;
+try {
+  const raw = JSON.parse(localStorage.getItem(KEY) || 'null');
+  if (raw && Array.isArray(raw.marked)) { marked = new Set(raw.marked); unmarked = new Set(raw.unmarked || []); }
+  else { marked = new Set(JSON.parse(localStorage.getItem(OLD) || '[]')); unmarked = new Set(); }
+} catch { marked = new Set(); unmarked = new Set(); }
+const saveApplied = () => {
+  try { localStorage.setItem(KEY, JSON.stringify({ marked: [...marked], unmarked: [...unmarked] })); } catch {}
+};
+// 表格里写「已投」的岗位默认算已投；本机取消标记后以本机为准
+const statusOf = j => marked.has(j.id) ? '已投'
+  : unmarked.has(j.id) ? (j.status === '已投' ? '待筛' : j.status)
+  : j.status;
+const isDone = j => statusOf(j) === '已投';
+
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function stars(n){ const k = Math.min(n,5); return '⭐'.repeat(k) + (n>5?'+':''); }
 
+let toastTimer;
+function toast(msg){
+  let t = document.getElementById('toast');
+  if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; document.body.appendChild(t); }
+  t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('show'), 1800);
+}
+
 function renderStats(){
   const s = DATA.stats;
+  const todo = DATA.jobs.filter(j => statusOf(j) === '待筛').length;
+  const done = DATA.jobs.filter(j => statusOf(j) === '已投').length;
   document.getElementById('stats').innerHTML = [
-    ['hl', s.total, '岗位总数'],
+    ['hl', DATA.jobs.length, '岗位总数'],
     ['', s.gz, '广州'],
     ['', s.fs, '佛山'],
-    ['', s.days, '抓取天数'],
+    ['', todo, '待筛'],
+    ['ok', done, '已投'],
   ].map(([c,v,l])=>`<div class="stat ${c}"><b>${v}</b><span>${l}</span></div>`).join('');
-  document.getElementById('gen').textContent = '桌面更新：' + DATA.generatedAt;
-  document.getElementById('cnt').textContent = s.total;
+  document.getElementById('gen').textContent = '更新于 ' + DATA.generatedAt + ' · ' + s.days + ' 个抓取日';
+  document.getElementById('cnt').textContent = DATA.jobs.length;
+  renderAppliedBar();
+}
+
+function renderAppliedBar(){
+  const bar = document.getElementById('appliedBar');
+  const list = DATA.jobs.filter(isDone);
+  if (!list.length) { bar.innerHTML = ''; return; }
+  bar.innerHTML = `<button class="copybtn" id="copyApplied">已投 ${list.length} 个 · 复制清单（便于同步回表格）</button>`;
+  document.getElementById('copyApplied').addEventListener('click', async () => {
+    const lines = list.sort((a,b)=>a.id.localeCompare(b.id))
+      .map(j => `${j.id} ${j.company} · ${j.job}（${j.city}）`);
+    const text = lines.join('\n');
+    try { await navigator.clipboard.writeText(text); toast('已复制 ' + lines.length + ' 条'); }
+    catch {
+      const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); ta.remove(); toast('已复制 ' + lines.length + ' 条');
+    }
+  });
 }
 
 function match(j){
   if (state.city && !j.city.includes(state.city)) return false;
-  if (state.status && j.status !== state.status) return false;
+  if (state.status && statusOf(j) !== state.status) return false;
   if (state.minStar && j.stars < Number(state.minStar)) return false;
   if (state.q){
     const q = state.q.toLowerCase();
@@ -175,26 +251,45 @@ function render(){
     return `<section class="day">
       <div class="dayhead"><h2>${esc(d)}</h2><span class="n">${arr.length} 个岗位</span><span class="bar"></span></div>
       ${arr.map(j=>{
-        const tag = j.url ? `<a class="card" href="${esc(j.url)}" target="_blank" rel="noopener">` : `<div class="card">`;
+        const st = statusOf(j), done = st === '已投';
+        const tag = j.url ? `<a class="card${done?' done':''}" href="${esc(j.url)}" target="_blank" rel="noopener">` : `<div class="card${done?' done':''}">`;
         const close = j.url ? '</a>' : '</div>';
         return `${tag}
           <div class="row1">
             <span class="id">${esc(j.id)}</span>
             <span class="stars" title="匹配度 ${j.stars}">${stars(j.stars)}</span>
-            <span class="st ${j.status==='待投'?'sent':''}">${esc(j.status)}</span>
+            <span class="st${st==='待投'?' sent':st==='已投'?' done':''}">${esc(st)}</span>
           </div>
           <p class="co">${esc(j.company)}</p>
           <p class="jt">${esc(j.job)}</p>
           <div class="endline">
             <span class="tag city">${esc(j.city)}</span>
             ${j.dir?`<span class="tag">${esc(j.dir)}</span>`:''}
-            ${j.url?'<span class="open">查看岗位 ↗</span>':'<span class="nolink">官方渠道 · 无直链</span>'}
+            <button class="mark${done?' on':''}" data-mark="${esc(j.id)}">${done?'✓ 已投':'标记已投'}</button>
+            ${j.url?'<span class="open">查看岗位 ↗</span>':'<span class="nolink">官方渠道</span>'}
           </div>
         ${close}`;
       }).join('')}
     </section>`;
   }).join('');
 }
+
+// 卡片内「标记已投」：阻止跳转
+document.getElementById('list').addEventListener('click', e => {
+  const btn = e.target.closest('.mark'); if (!btn) return;
+  e.preventDefault(); e.stopPropagation();
+  const id = btn.dataset.mark;
+  const job = DATA.jobs.find(x => x.id === id);
+  if (isDone(job)) {
+    marked.delete(id);
+    if (job && job.status === '已投') unmarked.add(id);  // 表格里已写的「已投」被本机取消
+    toast(id + ' 已取消标记');
+  } else {
+    marked.add(id); unmarked.delete(id);
+    toast(id + ' 已标记为已投');
+  }
+  saveApplied(); render(); renderStats();
+});
 
 document.getElementById('filters').addEventListener('click', e=>{
   const b = e.target.closest('.fbtn'); if(!b) return;
