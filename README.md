@@ -34,3 +34,11 @@ git add -A && git commit -m "update jobs $(date +%F)" && git push
 
 - 岗位链接优先指向 BOSS 直聘 `job_detail` 原始页；少数早期岗位来自官方/第三方渠道，无直链时显示为不可点卡片。
 - 页面无外部依赖，支持深色模式与移动端。
+
+## 本地推送
+
+本机 `git push` 因 schannel 证书吊销检查失败，改用 API 推送：
+
+```bash
+node push.mjs "update"
+```
