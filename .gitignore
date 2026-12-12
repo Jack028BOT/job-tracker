@@ -1,0 +1,5 @@
+node_modules/
+_preview_*.png
+_shot.mjs
+_test.mjs
+_audit.mjs
