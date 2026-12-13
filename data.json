@@ -1,17 +1,21 @@
 {
-  "generatedAt": "2026-12-12",
-  "metaLine": "- 岗位库总数：89（待筛 87 / 待投 2，截至 2026-12-12）",
+  "generatedAt": "2026-12-13",
+  "metaLine": "- 岗位库总数：95（待筛 93 / 待投 2，截至 2026-12-13）",
   "stats": {
-    "total": 89,
-    "gz": 73,
-    "fs": 14,
+    "total": 95,
+    "gz": 77,
+    "fs": 16,
     "other": 2,
-    "todo": 87,
+    "todo": 93,
     "sent": 2,
     "applied": 0,
-    "days": 9
+    "days": 10
   },
   "days": [
+    {
+      "date": "2026-12-13",
+      "count": 6
+    },
     {
       "date": "2026-12-12",
       "count": 11
@@ -1117,6 +1121,78 @@
       "stars": 2,
       "status": "待筛",
       "url": "https://www.zhipin.com/job_detail/ec6eb386c4a499cc0nVz39y8E1VS.html?securityId=dMxeMzCgB3mwc-O1yUghyaVlw8qv71jFtX68bin6xzAOvTAkLWatoOP6apwt9Zbyqe4XDWp1c1YaqeBoJ9hmSQmT6TheE-bpMWgLVWd01fHc-vaQf6VJY_lvwxj3Pagt-A0a69BsLbfGG49YuXoMgeYNHfIGkOlXzeLcylFTATpHhOAOwH9ZiyXpCmxoB1O2lNCV-m8u4J4e_WLByJFp1bF7FMgnjIMqYTU4"
+    },
+    {
+      "id": "J139",
+      "date": "2026-12-13",
+      "company": "深蓝互动",
+      "job": "招聘运营/社媒运营实习生-广州｜27/28届",
+      "dir": "新媒体运营",
+      "city": "广州",
+      "link": "https://www.zhipin.com/job_detail/cdbed7f1b8a5a36c0n1429S5FVBX.html?securityId=JD4dH0WuLY4B9-k1qRaVcYfyCUV3u_5f6jcmV84AA_W58zCD8IBTJyoPTUTP77dqUxFXbldhNGyqd__dFKFYl1EnUC90gPRq4yVXDH9xDYLfEX1oALYmwq2BihBumTIWLOcVpG83TBf_YN0SCwIwkDMdIZk74X5KoeuofJ4Wfh8_j0g1obzO4NDuBy90bonTrqve4-eNG7EHjUix8F0M1e8WXhmkx95Es6kuzgPjtTbXhzO-zXpCHBZA5Xwfgsc~",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/cdbed7f1b8a5a36c0n1429S5FVBX.html?securityId=JD4dH0WuLY4B9-k1qRaVcYfyCUV3u_5f6jcmV84AA_W58zCD8IBTJyoPTUTP77dqUxFXbldhNGyqd__dFKFYl1EnUC90gPRq4yVXDH9xDYLfEX1oALYmwq2BihBumTIWLOcVpG83TBf_YN0SCwIwkDMdIZk74X5KoeuofJ4Wfh8_j0g1obzO4NDuBy90bonTrqve4-eNG7EHjUix8F0M1e8WXhmkx95Es6kuzgPjtTbXhzO-zXpCHBZA5Xwfgsc~"
+    },
+    {
+      "id": "J140",
+      "date": "2026-12-13",
+      "company": "广州万花贸易有限公司",
+      "job": "新媒体运营实习生",
+      "dir": "新媒体运营",
+      "city": "广州番禺",
+      "link": "https://www.zhipin.com/job_detail/32d484e26b2c818203N409i-FFJW.html?securityId=C8Iz95r75sFF3-K1Qji2aQGJENESLa-ZXQhAy0h9CiTE_AteZPn8vavmo7GvmhJc-ui8FG8g5sos8f3WAVvvd5QpxU0i6IIBkIoIzwn5X2qCln6cQ4SlWmmWNGXnFK0Iq6pAceuKhTCUnoJjGpoSdocFfv-RdECkYazFCpOgsXvgOuUxHsi_P13rMCK64gSpxbMxLPxuLBJKkRFzxm48N_XY2SncM84WKzgBOMc~",
+      "stars": 3,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/32d484e26b2c818203N409i-FFJW.html?securityId=C8Iz95r75sFF3-K1Qji2aQGJENESLa-ZXQhAy0h9CiTE_AteZPn8vavmo7GvmhJc-ui8FG8g5sos8f3WAVvvd5QpxU0i6IIBkIoIzwn5X2qCln6cQ4SlWmmWNGXnFK0Iq6pAceuKhTCUnoJjGpoSdocFfv-RdECkYazFCpOgsXvgOuUxHsi_P13rMCK64gSpxbMxLPxuLBJKkRFzxm48N_XY2SncM84WKzgBOMc~"
+    },
+    {
+      "id": "J141",
+      "date": "2026-12-13",
+      "company": "荣耀游戏",
+      "job": "游戏直播运营（实习生）",
+      "dir": "内容运营",
+      "city": "广州天河",
+      "link": "https://www.zhipin.com/job_detail/ce4932f958f8149d03x_29i5FlpU.html?securityId=d7chuLOjXbVML-C1QVOBJfJKF5dNoHi01Ybrnk6CLZIU8F46Izjpon-YkRmCq3cjOYuxMnpRPW802uTjhTFdtpE5ANKV5CbPllZx0Pp8W7S_QCBPvLee9i1kwsubUzEbWELA7LdKOjMzuTo3XHOqxx8HWa9fZVOBxeNoIy9Qyh6NhTbvdj0WkdeGX6j37l3WlKo8_1hfy-C0ZbJP0dcnCi6cGNswigePlBqir-vyt9V3nkx5wRFJj24m0GTIh80~",
+      "stars": 3,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/ce4932f958f8149d03x_29i5FlpU.html?securityId=d7chuLOjXbVML-C1QVOBJfJKF5dNoHi01Ybrnk6CLZIU8F46Izjpon-YkRmCq3cjOYuxMnpRPW802uTjhTFdtpE5ANKV5CbPllZx0Pp8W7S_QCBPvLee9i1kwsubUzEbWELA7LdKOjMzuTo3XHOqxx8HWa9fZVOBxeNoIy9Qyh6NhTbvdj0WkdeGX6j37l3WlKo8_1hfy-C0ZbJP0dcnCi6cGNswigePlBqir-vyt9V3nkx5wRFJj24m0GTIh80~"
+    },
+    {
+      "id": "J142",
+      "date": "2026-12-13",
+      "company": "微革网络科技",
+      "job": "商品营销策划实习生",
+      "dir": "活动策划",
+      "city": "广州天河",
+      "link": "https://www.zhipin.com/job_detail/eba884456d7a50590n143N29E1BS.html?securityId=koN1SqxM0B2ns-F1mHj7m0cPx64b0QJlqb-oULQqSNPQbLAeozB6L0B4POnp7JvoYnvYYqv2WrBp0Cs8PklsjXmwCvM_cutiDlu2VaEsM9CuAs_IV5KAK3n6GEFomcRC8fh3HPA1MpzU3PJ1utf7Mr1YLPZJdMGRrdfO3d2D4KSOVxkrA7oJeI_Py9WCqaFzjJYLYU8woORNGUBv4i2R-PoA9kSmIrF9cRs~",
+      "stars": 3,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/eba884456d7a50590n143N29E1BS.html?securityId=koN1SqxM0B2ns-F1mHj7m0cPx64b0QJlqb-oULQqSNPQbLAeozB6L0B4POnp7JvoYnvYYqv2WrBp0Cs8PklsjXmwCvM_cutiDlu2VaEsM9CuAs_IV5KAK3n6GEFomcRC8fh3HPA1MpzU3PJ1utf7Mr1YLPZJdMGRrdfO3d2D4KSOVxkrA7oJeI_Py9WCqaFzjJYLYU8woORNGUBv4i2R-PoA9kSmIrF9cRs~"
+    },
+    {
+      "id": "J143",
+      "date": "2026-12-13",
+      "company": "星王文化国际传播集团",
+      "job": "活动营销统筹师实习生",
+      "dir": "活动策划",
+      "city": "佛山南海",
+      "link": "https://www.zhipin.com/job_detail/02fd4f9b10ff85171Hd839-7FlJW.html?securityId=rV1rTHSozpRIv-l1kk88g7mUoioCDeAkiRebdBcTdWoySZPy3-TIhpT6YYwL31E7-5KR2yoTKAbXdo1iQLgZGApUu-dyfQJvtk3zfQkOQ53hfOBOar7Nm0bQploaDBLsb1ZgQxUay0djN0WtYyVaLlDS6vlBGtuvMkzMMAG13QxnU32E9-3qaB5s16hcZvNIMTcDBNuNre7TRCB2Yzd3xYk_CdU-z7VOMe0~",
+      "stars": 3,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/02fd4f9b10ff85171Hd839-7FlJW.html?securityId=rV1rTHSozpRIv-l1kk88g7mUoioCDeAkiRebdBcTdWoySZPy3-TIhpT6YYwL31E7-5KR2yoTKAbXdo1iQLgZGApUu-dyfQJvtk3zfQkOQ53hfOBOar7Nm0bQploaDBLsb1ZgQxUay0djN0WtYyVaLlDS6vlBGtuvMkzMMAG13QxnU32E9-3qaB5s16hcZvNIMTcDBNuNre7TRCB2Yzd3xYk_CdU-z7VOMe0~"
+    },
+    {
+      "id": "J144",
+      "date": "2026-12-13",
+      "company": "奇遇文化",
+      "job": "实习文案编辑",
+      "dir": "内容运营",
+      "city": "佛山南海",
+      "link": "https://www.zhipin.com/job_detail/2c67cdf3107c44bd03J90961FFNY.html?securityId=EE4x3vJTvMvJm-_1l71wu1Dr9jzNbTJv3vxYcm_Cj5As73gsIqUeuHL__kRm9OxHFwKpMotisLWf4-xnTot71lqiSHO3ggZkeJZM88ArXc4cC4uZa94EH9ZZHHWp_FJ9zGjsjMYiUFICY79mLWAomAHsw63VdEekBn9qmlRPiwoEW1DsVGQNEmAGfsJu2or54sS0jj65sa0KbbWpI6SnTWKvXET1TMANdGutSQ~~",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/2c67cdf3107c44bd03J90961FFNY.html?securityId=EE4x3vJTvMvJm-_1l71wu1Dr9jzNbTJv3vxYcm_Cj5As73gsIqUeuHL__kRm9OxHFwKpMotisLWf4-xnTot71lqiSHO3ggZkeJZM88ArXc4cC4uZa94EH9ZZHHWp_FJ9zGjsjMYiUFICY79mLWAomAHsw63VdEekBn9qmlRPiwoEW1DsVGQNEmAGfsJu2or54sS0jj65sa0KbbWpI6SnTWKvXET1TMANdGutSQ~~"
     }
   ]
 }
