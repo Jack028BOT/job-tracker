@@ -1,17 +1,21 @@
 {
-  "generatedAt": "2026-12-13",
-  "metaLine": "- 岗位库总数：95（待筛 93 / 待投 2，截至 2026-12-13）",
+  "generatedAt": "2026-12-14",
+  "metaLine": "- 岗位库总数：100（待筛 98 / 待投 2，截至 2026-12-14）",
   "stats": {
-    "total": 95,
-    "gz": 77,
-    "fs": 16,
+    "total": 100,
+    "gz": 79,
+    "fs": 19,
     "other": 2,
-    "todo": 93,
+    "todo": 98,
     "sent": 2,
     "applied": 0,
-    "days": 10
+    "days": 11
   },
   "days": [
+    {
+      "date": "2026-12-14",
+      "count": 5
+    },
     {
       "date": "2026-12-13",
       "count": 6
@@ -1193,6 +1197,66 @@
       "stars": 2,
       "status": "待筛",
       "url": "https://www.zhipin.com/job_detail/2c67cdf3107c44bd03J90961FFNY.html?securityId=EE4x3vJTvMvJm-_1l71wu1Dr9jzNbTJv3vxYcm_Cj5As73gsIqUeuHL__kRm9OxHFwKpMotisLWf4-xnTot71lqiSHO3ggZkeJZM88ArXc4cC4uZa94EH9ZZHHWp_FJ9zGjsjMYiUFICY79mLWAomAHsw63VdEekBn9qmlRPiwoEW1DsVGQNEmAGfsJu2or54sS0jj65sa0KbbWpI6SnTWKvXET1TMANdGutSQ~~"
+    },
+    {
+      "id": "J145",
+      "date": "2026-12-14",
+      "company": "欧莱雅百库",
+      "job": "北亚内容运营实习（台湾市场）",
+      "dir": "内容运营",
+      "city": "广州海珠",
+      "link": "https://www.zhipin.com/job_detail/57a32084b7823b260nd_3t-0EFBR.html?securityId=W2w5ou8nBVp9U-61RGffYPsOFzDJvP_pgcCZx9wGf43J4o_0hgpllMdATBt1eQeVeDx1GHcBVoRZOr1THdT8rCYBKBwiSZk3DZBjSfGb6oszeGtYicVdOQ8zZxuI5sbp5mUc0zz-Ux3lIiCmrzCdEDVJU6mpnhWeD5uyydiF9ya1z1xgxPQxlYXj5JRJt-7fnxwOZ8ZMzH96a1BkEqRYYFkGpf6y2It_NFY4F1qHp2mKLLbLWmeQCQOaD5UQF9u7",
+      "stars": 4,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/57a32084b7823b260nd_3t-0EFBR.html?securityId=W2w5ou8nBVp9U-61RGffYPsOFzDJvP_pgcCZx9wGf43J4o_0hgpllMdATBt1eQeVeDx1GHcBVoRZOr1THdT8rCYBKBwiSZk3DZBjSfGb6oszeGtYicVdOQ8zZxuI5sbp5mUc0zz-Ux3lIiCmrzCdEDVJU6mpnhWeD5uyydiF9ya1z1xgxPQxlYXj5JRJt-7fnxwOZ8ZMzH96a1BkEqRYYFkGpf6y2It_NFY4F1qHp2mKLLbLWmeQCQOaD5UQF9u7"
+    },
+    {
+      "id": "J146",
+      "date": "2026-12-14",
+      "company": "美的",
+      "job": "用户产品实习生（AIGC）",
+      "dir": "产品运营",
+      "city": "佛山顺德",
+      "link": "https://www.zhipin.com/job_detail/33e3a65e733ae2e60n173dW_FFBZ.html?securityId=hUJdSRuZri-fM-m1I9LEeZMPbZspMlFDzMoZWqycNULmrXLSPsFO3-0YZ_EpKZVxdHzrKiAloIUPyMufgT6f0eZSSjEauQeFPTlBmFX-Ux9txRbRnNVnRZcFuxQeN-EYuyvUzHF2JDzDqoigH7WTBPv5f7yvDDTBkFxAE6GKmM2f1IU2OOo3pLBHUBbEVGd-XOT8dZZ5mMlG46il6Ly7ynhUNJ3QDju5FpbV",
+      "stars": 3,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/33e3a65e733ae2e60n173dW_FFBZ.html?securityId=hUJdSRuZri-fM-m1I9LEeZMPbZspMlFDzMoZWqycNULmrXLSPsFO3-0YZ_EpKZVxdHzrKiAloIUPyMufgT6f0eZSSjEauQeFPTlBmFX-Ux9txRbRnNVnRZcFuxQeN-EYuyvUzHF2JDzDqoigH7WTBPv5f7yvDDTBkFxAE6GKmM2f1IU2OOo3pLBHUBbEVGd-XOT8dZZ5mMlG46il6Ly7ynhUNJ3QDju5FpbV"
+    },
+    {
+      "id": "J147",
+      "date": "2026-12-14",
+      "company": "美的",
+      "job": "企业文化实习生",
+      "dir": "内容运营",
+      "city": "佛山顺德",
+      "link": "https://www.zhipin.com/job_detail/8999ea6b89af18a50nB62dW6GFtU.html?securityId=dxkkkAoLJtaWL-41F1e20CqUzFm6KquJP3knDFY18qTWacbx5h_1nSdGdKx-QOxiGppHZ6vuz5YHm7Drqn7kG30oBYni9W0q_KxDUMEAW8NcwXjx1RkI7DsyeR524H0GtI5_vvDTxD8tFFESwEQBDAe4tTswyzUQHuh4tM0hJ0NWJ6K5t2DCZ8xCJYIEFSCdtYq6_OJ5I1bAznQc5dC65DgpPXdZGiyqtMOhxnBw7s7Vp3koLE-GhnPh6GM49w~~",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/8999ea6b89af18a50nB62dW6GFtU.html?securityId=dxkkkAoLJtaWL-41F1e20CqUzFm6KquJP3knDFY18qTWacbx5h_1nSdGdKx-QOxiGppHZ6vuz5YHm7Drqn7kG30oBYni9W0q_KxDUMEAW8NcwXjx1RkI7DsyeR524H0GtI5_vvDTxD8tFFESwEQBDAe4tTswyzUQHuh4tM0hJ0NWJ6K5t2DCZ8xCJYIEFSCdtYq6_OJ5I1bAznQc5dC65DgpPXdZGiyqtMOhxnBw7s7Vp3koLE-GhnPh6GM49w~~"
+    },
+    {
+      "id": "J148",
+      "date": "2026-12-14",
+      "company": "广州市守中广告",
+      "job": "活动执行实习生",
+      "dir": "活动策划",
+      "city": "佛山顺德",
+      "link": "https://www.zhipin.com/job_detail/5b6e1077962c368d0nR62N21EFZX.html?securityId=3fdj95F0U4cPz-91QrSE51j_-L1zXCDumst_xGow_vPpauWYU9xruXA6MvWZgd2L_D8evtQXPZJryhDbO_bMiB6xd5OywQ6pCZUylk6Zj3RtUMry5n-IilIYg4hpthUd4eiQ9vUub8dEKdzCa05UANvHZWLaYRMxvrfcFwJgMyQFXmg5hZ9nUDPvIp7t9YlwStjejZvMWut0bK-cwNYwqGy1UL4LUN3GGoNb8g~~",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/5b6e1077962c368d0nR62N21EFZX.html?securityId=3fdj95F0U4cPz-91QrSE51j_-L1zXCDumst_xGow_vPpauWYU9xruXA6MvWZgd2L_D8evtQXPZJryhDbO_bMiB6xd5OywQ6pCZUylk6Zj3RtUMry5n-IilIYg4hpthUd4eiQ9vUub8dEKdzCa05UANvHZWLaYRMxvrfcFwJgMyQFXmg5hZ9nUDPvIp7t9YlwStjejZvMWut0bK-cwNYwqGy1UL4LUN3GGoNb8g~~"
+    },
+    {
+      "id": "J149",
+      "date": "2026-12-14",
+      "company": "汉全科技",
+      "job": "产品助理实习生",
+      "dir": "产品运营",
+      "city": "广州黄埔",
+      "link": "https://www.zhipin.com/job_detail/24ad811cdb38b0091HZ-0ti0EFNS.html?securityId=ab3jwgcUIeXae-g1CvYOheu5vUyB2X1eyVHfayyaJ40wzX01R3LeIgfsA9QyZuNZP_xq8FExEHna6aFsEnO_0E0SGUD5bk74NG6kgiCr1bN55JdRLIYix5mpQXZCUQDfVQVbBV4eW-z8X_eQE6e9ALbvTRf3-1OI7wqILcsKIop2L4nfRnXCkqHDh_mRFBPui3fPDYk2lGVRRvEp_Ey7Hg7LPCXOtj47ZkaP4w~~",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/24ad811cdb38b0091HZ-0ti0EFNS.html?securityId=ab3jwgcUIeXae-g1CvYOheu5vUyB2X1eyVHfayyaJ40wzX01R3LeIgfsA9QyZuNZP_xq8FExEHna6aFsEnO_0E0SGUD5bk74NG6kgiCr1bN55JdRLIYix5mpQXZCUQDfVQVbBV4eW-z8X_eQE6e9ALbvTRf3-1OI7wqILcsKIop2L4nfRnXCkqHDh_mRFBPui3fPDYk2lGVRRvEp_Ey7Hg7LPCXOtj47ZkaP4w~~"
     }
   ]
 }
