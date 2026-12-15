@@ -1,17 +1,21 @@
 {
-  "generatedAt": "2026-12-14",
-  "metaLine": "- 岗位库总数：155（待筛 153 / 待投 2，截至 2026-12-14）",
+  "generatedAt": "2026-12-15",
+  "metaLine": "- 岗位库总数：171（待筛 169 / 待投 2，截至 2026-12-15）",
   "stats": {
-    "total": 155,
-    "gz": 128,
+    "total": 171,
+    "gz": 144,
     "fs": 25,
     "other": 2,
-    "todo": 153,
+    "todo": 169,
     "sent": 2,
     "applied": 0,
-    "days": 11
+    "days": 12
   },
   "days": [
+    {
+      "date": "2026-12-15",
+      "count": 16
+    },
     {
       "date": "2026-12-14",
       "count": 60
@@ -1917,6 +1921,198 @@
       "stars": 3,
       "status": "待筛",
       "url": "https://www.zhipin.com/job_detail/a896dbe8d65dc4600nB-2du1EltV.html?securityId=aO7OcG7JAVFFO-R1z19ftuUYf7iZ7QyL-7RVdi8nSHG2F9wDOuyMRiSrzKFs5cfUGehsXG78ViAwrAy0aK4UxAdSSPF9c4dtqx8sUP47T2htroW50c82BhQu8YZDq_ETC9i3ecKbhQQ9EmogfJeQ1LLToYoHltGlWvFU3ARTnxp_ecPRMa4XlIPcKa-ma7UXGAoYjWk7Y71N91qzQ96Hnvg_MYb2Wlof-pvYr2c~"
+    },
+    {
+      "id": "J205",
+      "date": "2026-12-15",
+      "company": "龙腾出行",
+      "job": "运营实习生-英语专业",
+      "dir": "新媒体运营",
+      "city": "广州越秀",
+      "link": "https://www.zhipin.com/job_detail/39397a658ef646230nVz2dm6ElpU.html?securityId=Q0kZkOjrZPV9q-m1EVVazrwjFpq6mudRq_ZpE6FOtR8V4FxCIRsuQNgq7Cu4HwYvInCYgqYr4oc9FLyx26HjheaN40J16eDO2Z900RwKw-Ga_wuKhzWGv5gq2-cqwH7uJA1Qd7umftpV5ZxT2rU3oB0oduQqSj5QkDGRG5Y9NkVpiJg9VMOczro_GBsiUlyAY3EN5VBpz954sQFT5r7X0pfTYvDg4DTrU2s~",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/39397a658ef646230nVz2dm6ElpU.html?securityId=Q0kZkOjrZPV9q-m1EVVazrwjFpq6mudRq_ZpE6FOtR8V4FxCIRsuQNgq7Cu4HwYvInCYgqYr4oc9FLyx26HjheaN40J16eDO2Z900RwKw-Ga_wuKhzWGv5gq2-cqwH7uJA1Qd7umftpV5ZxT2rU3oB0oduQqSj5QkDGRG5Y9NkVpiJg9VMOczro_GBsiUlyAY3EN5VBpz954sQFT5r7X0pfTYvDg4DTrU2s~"
+    },
+    {
+      "id": "J206",
+      "date": "2026-12-15",
+      "company": "广汽商贸",
+      "job": "新媒体实习生",
+      "dir": "新媒体运营",
+      "city": "广州南沙",
+      "link": "https://www.zhipin.com/job_detail/20720a83927540a403d609m9EVBQ.html?securityId=C2XXTpEjK1t1Q-D1iLLPWFrNHjbaazfL9NI-J8WbwAWBT9AJwWyxMRBdyBCTDDxLInkjeZ6s2VdL5swphvUb8pgzt1hZNtTIlaWwvFDQe-Un6u2V_h2g14hi3qmrNsIxwWMI2mAsic07LCizHYuFUZslKSvWOHxaA_G8V-nco8enp8ZhRbxFUv6-ED9QHE1GGEv8D5r6wzm-ppXCWddqXjPk-oOXEJOUqa59kxP_",
+      "stars": 3,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/20720a83927540a403d609m9EVBQ.html?securityId=C2XXTpEjK1t1Q-D1iLLPWFrNHjbaazfL9NI-J8WbwAWBT9AJwWyxMRBdyBCTDDxLInkjeZ6s2VdL5swphvUb8pgzt1hZNtTIlaWwvFDQe-Un6u2V_h2g14hi3qmrNsIxwWMI2mAsic07LCizHYuFUZslKSvWOHxaA_G8V-nco8enp8ZhRbxFUv6-ED9QHE1GGEv8D5r6wzm-ppXCWddqXjPk-oOXEJOUqa59kxP_"
+    },
+    {
+      "id": "J207",
+      "date": "2026-12-15",
+      "company": "广之旅国际旅行社",
+      "job": "新媒体编辑助理（实习）",
+      "dir": "新媒体运营",
+      "city": "广州白云",
+      "link": "https://www.zhipin.com/job_detail/0f90d0cb142e3e6f1H140tS9FFFQ.html?securityId=C7hEZNfiVwoWs-d1-uHI4T2Cyn4DswshtDxX1XCDiBPOQVGodbUC5e4CcBi_8s5zv3rlf9lZWMYg4LHpVXkW9-LvrlYzM7nOlC-Rto_ShJ0gG6cBmyqLiwpAgI-C8SVqEhYUv9GsTJ7njkSgLwpZzvaj0-MUg4Sk4wVu4Bujc3gqaXyMwjJZe19_-faRhI_YBuswU_T1n2gjA5ETysj61_YxjPBovm0RP4YhtCmR5j_PZddK6xRV6n8z3neob8io",
+      "stars": 3,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/0f90d0cb142e3e6f1H140tS9FFFQ.html?securityId=C7hEZNfiVwoWs-d1-uHI4T2Cyn4DswshtDxX1XCDiBPOQVGodbUC5e4CcBi_8s5zv3rlf9lZWMYg4LHpVXkW9-LvrlYzM7nOlC-Rto_ShJ0gG6cBmyqLiwpAgI-C8SVqEhYUv9GsTJ7njkSgLwpZzvaj0-MUg4Sk4wVu4Bujc3gqaXyMwjJZe19_-faRhI_YBuswU_T1n2gjA5ETysj61_YxjPBovm0RP4YhtCmR5j_PZddK6xRV6n8z3neob8io"
+    },
+    {
+      "id": "J208",
+      "date": "2026-12-15",
+      "company": "凡科",
+      "job": "文案编辑实习生",
+      "dir": "内容运营",
+      "city": "广州海珠",
+      "link": "https://www.zhipin.com/job_detail/2c69f94801796be20nV_3di0ElRR.html?securityId=GUFXY9BWBErHl-O19RXJDlvWehnbRAmEfqY2wiBYiOCBqI-1et8ERwDEwv3UpKvE6-j9-0VHC0OzNu-vilQYiBLwI24BGaCLC5vwNdUuKc686il1w5NOfSYPh3hJ4UwaQTVg3y8edZy4g-bqZ1vaembbcujL4Fw3FQ_CNHUxWK-ZGf_zdwTTowSRqvRpKUYsb701ealBIuk0b3msEdKCgnVkovKk6wG_JHh9qwG9_yS-yZex2QoknmVUMUlFcQ~~",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/2c69f94801796be20nV_3di0ElRR.html?securityId=GUFXY9BWBErHl-O19RXJDlvWehnbRAmEfqY2wiBYiOCBqI-1et8ERwDEwv3UpKvE6-j9-0VHC0OzNu-vilQYiBLwI24BGaCLC5vwNdUuKc686il1w5NOfSYPh3hJ4UwaQTVg3y8edZy4g-bqZ1vaembbcujL4Fw3FQ_CNHUxWK-ZGf_zdwTTowSRqvRpKUYsb701ealBIuk0b3msEdKCgnVkovKk6wG_JHh9qwG9_yS-yZex2QoknmVUMUlFcQ~~"
+    },
+    {
+      "id": "J209",
+      "date": "2026-12-15",
+      "company": "别注文化",
+      "job": "新媒体实习生",
+      "dir": "新媒体运营",
+      "city": "广州越秀",
+      "link": "https://www.zhipin.com/job_detail/73912085fb48e5f41nJ42d6_GFJZ.html?securityId=IPItuWeoToSVp-C15PgspszmdeIruUEkVg5TlrBdN1bnvDkBxU6VSVm79KV8RJd4I9rd9DmEqSwYtg7HuyeZPJYfAI2fr2kDnLe2fCw296wIpQ01XSsoE1DKamqcHZ4NkyOP1HMQI2N10b9VWacTFcM-oCok1HKLCGnvEDOkh7aMvqujQ8BIBuyz-W35BF4eJ4a_FqG1PYmc7TPABmPvJnESVuunpt_hkPQjXA~~",
+      "stars": 3,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/73912085fb48e5f41nJ42d6_GFJZ.html?securityId=IPItuWeoToSVp-C15PgspszmdeIruUEkVg5TlrBdN1bnvDkBxU6VSVm79KV8RJd4I9rd9DmEqSwYtg7HuyeZPJYfAI2fr2kDnLe2fCw296wIpQ01XSsoE1DKamqcHZ4NkyOP1HMQI2N10b9VWacTFcM-oCok1HKLCGnvEDOkh7aMvqujQ8BIBuyz-W35BF4eJ4a_FqG1PYmc7TPABmPvJnESVuunpt_hkPQjXA~~"
+    },
+    {
+      "id": "J210",
+      "date": "2026-12-15",
+      "company": "满山丘",
+      "job": "新媒体实习生",
+      "dir": "新媒体运营",
+      "city": "广州黄埔",
+      "link": "https://www.zhipin.com/job_detail/709643951f23673a03B52tS1GFBZ.html?securityId=HMyGfQzCvMWkW-q1ceYQAxze-1PRR3AmIRQXjFZn_s3q7KwXvpG2AcZ8vfrjZPhA7e7KbEBfJ6ZyzHZbJtcNIwc8GY17DvuyppkbVEqgibba2vSb4PMKnGgencmlgj94tGtwyC62C_O0eA_iuiMjZwt4dhd_9IACCbx0ZtjkbKduJ28BiVRk1-XwVYe-yEI8hLxii0aoD631hRBPDwkpn0f3VgTWBfsIdTnhRHE~",
+      "stars": 3,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/709643951f23673a03B52tS1GFBZ.html?securityId=HMyGfQzCvMWkW-q1ceYQAxze-1PRR3AmIRQXjFZn_s3q7KwXvpG2AcZ8vfrjZPhA7e7KbEBfJ6ZyzHZbJtcNIwc8GY17DvuyppkbVEqgibba2vSb4PMKnGgencmlgj94tGtwyC62C_O0eA_iuiMjZwt4dhd_9IACCbx0ZtjkbKduJ28BiVRk1-XwVYe-yEI8hLxii0aoD631hRBPDwkpn0f3VgTWBfsIdTnhRHE~"
+    },
+    {
+      "id": "J211",
+      "date": "2026-12-15",
+      "company": "朗圣药业",
+      "job": "新媒体运营实习生（27届优先/双休）",
+      "dir": "新媒体运营",
+      "city": "广州黄埔",
+      "link": "https://www.zhipin.com/job_detail/55855e66a4e9d8dc0nd73d-9EltQ.html?securityId=CNnuG39F1TiHP-Q1O0QiiVy58vaiTxTGD5-oOjbuVzF1u1oezjl10ZmYJ4wN3UsPlZxYl4R0lkNEBjAUXXC5V6e5oXFpbu7JqDbGwCHXwkc4U4vRzut4GXNx9tx4HGRoLVma_LWBxo2vzsMe-d7s4_vaJ_ZRUMBBwe-LsFUqNJWA69mCY9bV0ncUyOb7_8u-KMlDYJLdCZxY72oIwJeF4ikDzTvMVB0YICBCwg~~",
+      "stars": 3,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/55855e66a4e9d8dc0nd73d-9EltQ.html?securityId=CNnuG39F1TiHP-Q1O0QiiVy58vaiTxTGD5-oOjbuVzF1u1oezjl10ZmYJ4wN3UsPlZxYl4R0lkNEBjAUXXC5V6e5oXFpbu7JqDbGwCHXwkc4U4vRzut4GXNx9tx4HGRoLVma_LWBxo2vzsMe-d7s4_vaJ_ZRUMBBwe-LsFUqNJWA69mCY9bV0ncUyOb7_8u-KMlDYJLdCZxY72oIwJeF4ikDzTvMVB0YICBCwg~~"
+    },
+    {
+      "id": "J212",
+      "date": "2026-12-15",
+      "company": "游酷盛世",
+      "job": "直播运营实习生",
+      "dir": "内容运营",
+      "city": "广州天河",
+      "link": "https://www.zhipin.com/job_detail/4b2e4015200384a403x93NS1EFtZ.html?securityId=PEn0dx4bqtTDt-U1EB0XPocmzZSXF4Il0ZqTEz5zdzzYk1_paXE_dwiNxfKIgLwewokpFK-b2U_iQovoH1gxQnTNJx4-0GAlAkDtyeLJ1JDf5SqBA0khLFIWotReFS5y2Xp8ALlJWh8tqKRSeorKr1wdaZQeypIUZkXTHM4wKyczYn-BICNgIoDQ9YBLgeQvmSurGfqfCaWi2sOnEBvo4V_plhMyhcFFNgRc",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/4b2e4015200384a403x93NS1EFtZ.html?securityId=PEn0dx4bqtTDt-U1EB0XPocmzZSXF4Il0ZqTEz5zdzzYk1_paXE_dwiNxfKIgLwewokpFK-b2U_iQovoH1gxQnTNJx4-0GAlAkDtyeLJ1JDf5SqBA0khLFIWotReFS5y2Xp8ALlJWh8tqKRSeorKr1wdaZQeypIUZkXTHM4wKyczYn-BICNgIoDQ9YBLgeQvmSurGfqfCaWi2sOnEBvo4V_plhMyhcFFNgRc"
+    },
+    {
+      "id": "J213",
+      "date": "2026-12-15",
+      "company": "韩后",
+      "job": "直播运营助理实习生",
+      "dir": "内容运营",
+      "city": "广州天河",
+      "link": "https://www.zhipin.com/job_detail/92c3fc6dbceec3320nB-3t-9GFZT.html?securityId=kpql5yFIhz87k-A1V1vsPSNyw35oRKoy94wI1JA9f7HNMZhg34TVh5cTRt4V_9lqwiAbw3tyWtpKGDjiuC7HG2OY0GU_cHMKchpK7NYc6XMnG1Epx9RVnmRSUgoJHupnKU8XAutk_8lgSDHkL7OeU5jZuV11ZTatpbU_0SZE6jkqEMtBQ_2GFGndAgz3ofQpDESxqmAZhapRbg54uEiWaWe6aNmFwvKBwBX7mXMrJebBi8-ZkZrTrg9AI7qmZTAbLg~~",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/92c3fc6dbceec3320nB-3t-9GFZT.html?securityId=kpql5yFIhz87k-A1V1vsPSNyw35oRKoy94wI1JA9f7HNMZhg34TVh5cTRt4V_9lqwiAbw3tyWtpKGDjiuC7HG2OY0GU_cHMKchpK7NYc6XMnG1Epx9RVnmRSUgoJHupnKU8XAutk_8lgSDHkL7OeU5jZuV11ZTatpbU_0SZE6jkqEMtBQ_2GFGndAgz3ofQpDESxqmAZhapRbg54uEiWaWe6aNmFwvKBwBX7mXMrJebBi8-ZkZrTrg9AI7qmZTAbLg~~"
+    },
+    {
+      "id": "J214",
+      "date": "2026-12-15",
+      "company": "优矩互动",
+      "job": "直播运营助理实习（大小周）",
+      "dir": "内容运营",
+      "city": "广州海珠",
+      "link": "https://www.zhipin.com/job_detail/4be5dbae5fbe3efe0n1-2N20FFNT.html?securityId=sCIG90q3uQ-0b-31fIzp_2TQeqcqDkXngzUUCFN41UYZ7OU2wOnyLa2_ZFc0q1t6e17O3JlpkUFOgT8HQo2lNV39kLN9sPpD8Kpz_TNKLAoGkNf_h5T1ZYrskmlw4dtmj3dCPWzuez6gtOROeMQ-W2qKPPDl4GPxrAgudD5Iy1WL9PaIgxqGRwKnjKHLCoBk-ByU8t3R2qqrvTYKsg0x2T-tm0NQXw_xSg2RG26IICCJGUAjzP94cgHo8RW23w0~",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/4be5dbae5fbe3efe0n1-2N20FFNT.html?securityId=sCIG90q3uQ-0b-31fIzp_2TQeqcqDkXngzUUCFN41UYZ7OU2wOnyLa2_ZFc0q1t6e17O3JlpkUFOgT8HQo2lNV39kLN9sPpD8Kpz_TNKLAoGkNf_h5T1ZYrskmlw4dtmj3dCPWzuez6gtOROeMQ-W2qKPPDl4GPxrAgudD5Iy1WL9PaIgxqGRwKnjKHLCoBk-ByU8t3R2qqrvTYKsg0x2T-tm0NQXw_xSg2RG26IICCJGUAjzP94cgHo8RW23w0~"
+    },
+    {
+      "id": "J215",
+      "date": "2026-12-15",
+      "company": "时代传媒",
+      "job": "新周刊微博运营实习生",
+      "dir": "新媒体运营",
+      "city": "广州海珠",
+      "link": "https://www.zhipin.com/job_detail/590920e18ca361dc0nB439-7FFRQ.html?securityId=ykmNaDGSjTXys-T10mhsl0XBA5ZjMHCp-xHqwEYe3PoM84NBNbVIin_g1TR1q3vKy-l9JvAWGheQUpjQcWYfRfsFetL5kYxko7BmTKVuMq9T8GFjD4T8s4dRXKmoHYLKL0A-6DcJYVe4PJe3_iS-votkvUpJkwHDhdb5KAH8bCNF64UVQ1lNxUu4nkp0429tU5sxpvZWru5ikQLOkB0lzYfkvs75vwe87h_D4A8~",
+      "stars": 4,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/590920e18ca361dc0nB439-7FFRQ.html?securityId=ykmNaDGSjTXys-T10mhsl0XBA5ZjMHCp-xHqwEYe3PoM84NBNbVIin_g1TR1q3vKy-l9JvAWGheQUpjQcWYfRfsFetL5kYxko7BmTKVuMq9T8GFjD4T8s4dRXKmoHYLKL0A-6DcJYVe4PJe3_iS-votkvUpJkwHDhdb5KAH8bCNF64UVQ1lNxUu4nkp0429tU5sxpvZWru5ikQLOkB0lzYfkvs75vwe87h_D4A8~"
+    },
+    {
+      "id": "J216",
+      "date": "2026-12-15",
+      "company": "新东方",
+      "job": "市场运营实习生",
+      "dir": "新媒体运营",
+      "city": "广州天河",
+      "link": "https://www.zhipin.com/job_detail/f828ee42a966571003V42tS8EFNT.html?securityId=v4A6vYqOj6VwL-b1jkTB-4FfKqKbi97wyaMgQoLbwZLf__NrWcBuO3pnAWz_C2NrFu1OA-DtEpcENWO_BfAYMlMRMWRP3Y6kFukxsr-V5wN7-C7i-12Z4cq0zL3WBp5G06HctvEwIM_opcHOXAxm2iCStAGJE8R6h_ivwCKYA8sNuG9ZsI9Jds6FE3zhJ6DWkuYgCSvoeGOb_3Y_fk3KJ4pWgH42OhmugUQCLOkKnve6tzgIan7OFQA_UwtVk7Wp",
+      "stars": 3,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/f828ee42a966571003V42tS8EFNT.html?securityId=v4A6vYqOj6VwL-b1jkTB-4FfKqKbi97wyaMgQoLbwZLf__NrWcBuO3pnAWz_C2NrFu1OA-DtEpcENWO_BfAYMlMRMWRP3Y6kFukxsr-V5wN7-C7i-12Z4cq0zL3WBp5G06HctvEwIM_opcHOXAxm2iCStAGJE8R6h_ivwCKYA8sNuG9ZsI9Jds6FE3zhJ6DWkuYgCSvoeGOb_3Y_fk3KJ4pWgH42OhmugUQCLOkKnve6tzgIan7OFQA_UwtVk7Wp"
+    },
+    {
+      "id": "J217",
+      "date": "2026-12-15",
+      "company": "毅腾",
+      "job": "亚马逊运营实习生（双休）(J10215)",
+      "dir": "新媒体运营",
+      "city": "广州番禺",
+      "link": "https://www.zhipin.com/job_detail/b1d6ed0de5ed2cbf1H162d69F1FV.html?securityId=_0O1uH717c2zs-H1fWSM76sXWDEy6XJk1vPPf87-Xdsdb-EFZEKTF2FZ2qGa61dPlmO53Lm6nFPQ6X0Rvh1xcF6pehpkcYfwAFNMfylyjFpudas44pTvgM3Iu8ljxjZUJVfHdOFVLp1UkLDib18xh1QqQFvqCn-HRAARYCsKL00ptvlCMfX7V0IvoCJfsF2yGZ7kFw4vIf-ybBD_w83ivYiqtH5z1NKiaWRnGO9UlWLasuLcNV6AfTA6kNvxCy9b",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/b1d6ed0de5ed2cbf1H162d69F1FV.html?securityId=_0O1uH717c2zs-H1fWSM76sXWDEy6XJk1vPPf87-Xdsdb-EFZEKTF2FZ2qGa61dPlmO53Lm6nFPQ6X0Rvh1xcF6pehpkcYfwAFNMfylyjFpudas44pTvgM3Iu8ljxjZUJVfHdOFVLp1UkLDib18xh1QqQFvqCn-HRAARYCsKL00ptvlCMfX7V0IvoCJfsF2yGZ7kFw4vIf-ybBD_w83ivYiqtH5z1NKiaWRnGO9UlWLasuLcNV6AfTA6kNvxCy9b"
+    },
+    {
+      "id": "J218",
+      "date": "2026-12-15",
+      "company": "百度",
+      "job": "营销运营实习生（27届+百度直招）——广州",
+      "dir": "新媒体运营",
+      "city": "广州海珠",
+      "link": "https://www.zhipin.com/job_detail/22201bc131f10d490n152NS5F1FX.html?securityId=h3AMAHvPTU69y-51vZwDxBMM65m4678piZI_vZAA7WEEsHf0sFjpMJfBclYoPFXnX4QYSpZsPQgR80Tu_OoUNcjciEL6EvyHkFIzaE_JAf3uii8neAWQabbJgkhcb7xPbJefpt-6Bdeg-pblTH2Kh-84PSswUbfr_oExkUSNUkn8m4O9Ic9w0hEKJ9aK5Lvzr7uYwOsGe-SLHtYjJZkIiv-xT7vP4ojb5085vOm9",
+      "stars": 4,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/22201bc131f10d490n152NS5F1FX.html?securityId=h3AMAHvPTU69y-51vZwDxBMM65m4678piZI_vZAA7WEEsHf0sFjpMJfBclYoPFXnX4QYSpZsPQgR80Tu_OoUNcjciEL6EvyHkFIzaE_JAf3uii8neAWQabbJgkhcb7xPbJefpt-6Bdeg-pblTH2Kh-84PSswUbfr_oExkUSNUkn8m4O9Ic9w0hEKJ9aK5Lvzr7uYwOsGe-SLHtYjJZkIiv-xT7vP4ojb5085vOm9"
+    },
+    {
+      "id": "J219",
+      "date": "2026-12-15",
+      "company": "POVISON",
+      "job": "品类运营实习生",
+      "dir": "新媒体运营",
+      "city": "广州",
+      "link": "https://www.zhipin.com/job_detail/7b8d16d37aa042270nd_3928FVdW.html?securityId=B1TZCmOWUArre-81XbukSoOTStQ_C1ut0h0DaWWI0DePOSsuE5Du9XyAJ2JRYLTjg8URn-SYL0ggiujjrvYuiKPaC1vUaaHTUb63YDgVnqJWO7KYyooQFb2Haf43y_sKjM2YXrSVQ2RvlPqA2Axd40bMKoNvsglfyMHl02cuDRAEJ9tdj7eX2fezbu0squlnO4T0RMrtFMvFAfTBiviFZXc6O229_NTUrTFPLPM~",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/7b8d16d37aa042270nd_3928FVdW.html?securityId=B1TZCmOWUArre-81XbukSoOTStQ_C1ut0h0DaWWI0DePOSsuE5Du9XyAJ2JRYLTjg8URn-SYL0ggiujjrvYuiKPaC1vUaaHTUb63YDgVnqJWO7KYyooQFb2Haf43y_sKjM2YXrSVQ2RvlPqA2Axd40bMKoNvsglfyMHl02cuDRAEJ9tdj7eX2fezbu0squlnO4T0RMrtFMvFAfTBiviFZXc6O229_NTUrTFPLPM~"
+    },
+    {
+      "id": "J220",
+      "date": "2026-12-15",
+      "company": "世纪美尚",
+      "job": "拼多多运营实习生",
+      "dir": "新媒体运营",
+      "city": "广州海珠",
+      "link": "https://www.zhipin.com/job_detail/937dcf258528e88503N_2tW7F1dQ.html?securityId=JgZRSPla9VgAZ-l1Fe5xTHrVu7NitYL3OZIDJyJvB-pWiJLlVzJKecsp0aMpZRbTB-9JSdlOTPaDTu3g9oRjmsf8uu6m8XBYF4o5ANS_BI2OZrUwzYltYXemyTXOzNBJIvFg-d9RwSm4N34DwX_KOOyXY2zL_BDZ71zHsZVhGSGAmE0CywfPgCkjQuT5SLZ6483BJ54_Ht2yvxLb9mIVnj_X8uB9L74qiJDf0SLyNbssIi2a0wSB0Vqp-I6uhIw~",
+      "stars": 2,
+      "status": "待筛",
+      "url": "https://www.zhipin.com/job_detail/937dcf258528e88503N_2tW7F1dQ.html?securityId=JgZRSPla9VgAZ-l1Fe5xTHrVu7NitYL3OZIDJyJvB-pWiJLlVzJKecsp0aMpZRbTB-9JSdlOTPaDTu3g9oRjmsf8uu6m8XBYF4o5ANS_BI2OZrUwzYltYXemyTXOzNBJIvFg-d9RwSm4N34DwX_KOOyXY2zL_BDZ71zHsZVhGSGAmE0CywfPgCkjQuT5SLZ6483BJ54_Ht2yvxLb9mIVnj_X8uB9L74qiJDf0SLyNbssIi2a0wSB0Vqp-I6uhIw~"
     }
   ]
 }
